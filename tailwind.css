@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+/* shared styles */
+.display-flex {
+  display: flex;
+}
+
+.text-gray {
+  color: #252432;
+}
+.text-meet {
+  color: #8987a1;
+}
+
+/* header styles */
+
+/* navber relative styles */
+
+.navbar {
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-item {
+  margin-right: 30px;
+}
+.banner {
+  width: 100px;
+  height: 70px;
+  align-items: center;
+}
+.nav-links {
+  align-items: center;
+}
+
+.navbar {
+  max-width: 1440px;
+  margin: 0 auto;
+}
